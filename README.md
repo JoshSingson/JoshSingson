@@ -80,6 +80,9 @@ I am currently studying at New Era University, pursuing a Bachelor of Science in
 |---|---------|-------------|-------|
 | 01 | **Library Visitor Log System** | Web-based system with user authentication and visitor logging | ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white) ![JS](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
 | 02 | **Real Estate Website** | Property listing and browsing platform | ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white) ![JS](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| 03 | **Utilities Tool** | Multi-purpose utilities tool that pulls live data through external APIs | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![API](https://img.shields.io/badge/API-009688?style=flat-square&logo=fastapi&logoColor=white) |
+| 04 | **Budget Tracker** | Application for recording income and expenses and monitoring personal budgets | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
+| 05 | **Sales Management System** | System for managing products, sales records, and transactions with persistent data storage | ![JS](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Database](https://img.shields.io/badge/Database-4479A1?style=flat-square&logo=databricks&logoColor=white) |
 
 *Additional projects currently in development.*
 
