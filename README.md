@@ -98,25 +98,16 @@ I am currently studying at New Era University, pursuing a Bachelor of Science in
 - Website UI/UX Prototypes
 - Wireframes and User Flows
 
-**Figma Project Link**
+**Figma Projects**
 
-- Lawfirm Website Design
-https://www.figma.com/design/f3CNL9e929XPpE6ugf1YAa/MIDTERM-EXAM?node-id=0-1&t=MbmSQvJGxmeSaw3w-1
-
-- Photographer Website Design
-https://www.figma.com/design/yp54na5wna3mW58OcflXG6/Lab-6?node-id=0-1&t=YYNjMqR0bM8yq14v-1
-
-- Yoga Website Design
-https://www.figma.com/design/yp54na5wna3mW58OcflXG6/Lab-6?node-id=0-1&t=YYNjMqR0bM8yq14v-1
-
-- Plant Store Website Design
-https://www.figma.com/design/KYU9G1llYRssNCZSIxCFzi/Lab-4?node-id=0-1&t=FJz7C9dQ2Jo1UKmK-1
-
-- Men's Clothing Website Design
-https://www.figma.com/design/5trsECezsvxj3Mgg4ye3fM/Lab-3?node-id=0-1&t=U3SH35Jr2bzkWeZH-1
-
-- Jewelry Website Design
-https://www.figma.com/design/pSsHebiDGgtPTLAXCozYe6/Lab-2?node-id=0-1&t=vIwRVePxXoZDQZgZ-1
+| # | Project | Link |
+|---|---------|------|
+| 01 | **Law Firm Website Design** | [![View](https://img.shields.io/badge/View%20on%20Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)](https://www.figma.com/design/f3CNL9e929XPpE6ugf1YAa/MIDTERM-EXAM?node-id=0-1&t=MbmSQvJGxmeSaw3w-1) |
+| 02 | **Photographer Website Design** | [![View](https://img.shields.io/badge/View%20on%20Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)](https://www.figma.com/design/yp54na5wna3mW58OcflXG6/Lab-6?node-id=0-1&t=YYNjMqR0bM8yq14v-1) |
+| 03 | **Yoga Website Design** | [![View](https://img.shields.io/badge/View%20on%20Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)](https://www.figma.com/design/tV7ruWrE13PaipkOszW7FA/Lab-5?node-id=0-1&t=oEE7TBfFlc6JCKHc-1) |
+| 04 | **Plant Store Website Design** | [![View](https://img.shields.io/badge/View%20on%20Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)](https://www.figma.com/design/KYU9G1llYRssNCZSIxCFzi/Lab-4?node-id=0-1&t=FJz7C9dQ2Jo1UKmK-1) |
+| 05 | **Men's Clothing Website Design** | [![View](https://img.shields.io/badge/View%20on%20Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)](https://www.figma.com/design/5trsECezsvxj3Mgg4ye3fM/Lab-3?node-id=0-1&t=U3SH35Jr2bzkWeZH-1) |
+| 06 | **Jewelry Website Design** | [![View](https://img.shields.io/badge/View%20on%20Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)](https://www.figma.com/design/pSsHebiDGgtPTLAXCozYe6/Lab-2?node-id=0-1&t=vIwRVePxXoZDQZgZ-1) |
 
 **Technical Design — AutoCAD**
 
