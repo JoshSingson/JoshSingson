@@ -43,7 +43,6 @@ I am currently studying at New Era University, pursuing a Bachelor of Science in
 | [![TESDA](https://img.shields.io/badge/Installing%20and%20Configuring%20Computer%20Systems-0038A8?style=flat-square)](https://e-tesda.gov.ph/mod/customcert/view.php?id=41354&downloadown=1) | TESDA Online Program | 2026 |
 | [![TESDA](https://img.shields.io/badge/Introduction%20to%20Computer%20Systems%20Servicing-0038A8?style=flat-square)](https://e-tesda.gov.ph/mod/customcert/view.php?id=41351&downloadown=1) | TESDA Online Program | 2026 |
 | [![TESDA](https://img.shields.io/badge/Maintaining%20Computer%20Systems%20and%20Networks-0038A8?style=flat-square)](https://e-tesda.gov.ph/mod/customcert/view.php?id=41359&downloadown=1) | TESDA Online Program | 2026 |
-| [![DataAnalytics](https://img.shields.io/badge/Data%20Analytics%20with%20AI-149EF2?style=flat-square&logo=sololearn&logoColor=white)](https://www.sololearn.com/certificates/CC-7QUOJRYV) | Sololearn | 2026 |
 
 ---
 
