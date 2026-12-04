@@ -40,6 +40,10 @@ I am currently studying at New Era University, pursuing a Bachelor of Science in
 | [![Gemini](https://img.shields.io/badge/Gemini%20Certified%20University%20Student-4285F4?style=flat-square&logo=google&logoColor=white)](https://edu.google.accredible.com/a4e9a9d8-e6ac-4b52-9d4a-95411c363541#acc.hb4FQ8NV) | Google | 2026 – 2029 |
 | [![NoSQL](https://img.shields.io/badge/NoSQL%20%26%20DBaaS%20101-054ADA?style=flat-square&logo=ibm&logoColor=white)](https://courses.cognitiveclass.ai/certificates/6746c0747b054ff7b796928c6e601591) | IBM Cognitive Class | 2026 |
 | [![DataAnalytics](https://img.shields.io/badge/Data%20Analytics%20with%20AI-149EF2?style=flat-square&logo=sololearn&logoColor=white)](https://www.sololearn.com/certificates/CC-7QUOJRYV) | Sololearn | 2026 |
+| [![TESDA](https://img.shields.io/badge/Installing%20and%20Configuring%20Computer%20Systems-0038A8?style=flat-square)](LINK-1) | TESDA Online Program | 2026 |
+| [![TESDA](https://img.shields.io/badge/Introduction%20to%20Computer%20Systems%20Servicing-0038A8?style=flat-square)](LINK-2) | TESDA Online Program | 2026 |
+| [![TESDA](https://img.shields.io/badge/Maintaining%20Computer%20Systems%20and%20Networks-0038A8?style=flat-square)](LINK-3) | TESDA Online Program | 2026 |
+| [![DataAnalytics](https://img.shields.io/badge/Data%20Analytics%20with%20AI-149EF2?style=flat-square&logo=sololearn&logoColor=white)](https://www.sololearn.com/certificates/CC-7QUOJRYV) | Sololearn | 2026 |
 
 ---
 
